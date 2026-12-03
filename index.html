@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no">
+  <title>Swarm</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <canvas id="game"></canvas>
+
+  <div id="hud">
+    <div class="stat"><span class="label">Glints</span><span id="hud-glints">0</span></div>
+    <div class="stat"><span class="label">Wave</span><span id="hud-wave">0</span></div>
+    <div class="stat"><span class="label">Kills</span><span id="hud-kills">0</span></div>
+  </div>
+
+  <div id="tip" class="hidden"></div>
+  <div id="banner"></div>
+
+  <div id="shape-bar"></div>
+  <button id="strike-btn">STRIKE</button>
+
+  <div id="overlay">
+    <div class="panel">
+      <h1 id="title">Swarm</h1>
+      <div id="overlay-text"></div>
+      <button id="play-btn">Play</button>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
